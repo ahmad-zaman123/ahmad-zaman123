@@ -1,17 +1,17 @@
 {
   "username": "ahmad-zaman123",
-  "generated_at": "2026-12-12T22:10:53Z",
+  "generated_at": "2026-12-13T21:36:57Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 3097,
-  "active_days": 241,
+  "total_contributions": 3059,
+  "active_days": 238,
   "avg_per_active_day": 12.9,
   "current_streak": {
-    "length": 3,
+    "length": 4,
     "start": "2026-12-09",
-    "end": "2026-12-11"
+    "end": "2026-12-12"
   },
   "longest_streak": {
     "length": 63,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 193
+      "total": 154
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 8
+      "total": 9
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 12,
-      "level": 1
-    },
-    {
-      "date": "2025-12-10",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-11",
-      "count": 21,
-      "level": 2
-    },
-    {
-      "date": "2025-12-12",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-12-12",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
       "count": 0,
       "level": 0
     }
